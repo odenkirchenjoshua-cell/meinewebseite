@@ -1,0 +1,8 @@
+<html>
+	<head>
+		<title>Meine Webseite</title>
+	</head>
+	<body>
+		<h1>Meine Webseite</h1>
+	</body>
+</html>
